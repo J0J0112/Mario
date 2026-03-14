@@ -1,0 +1,37 @@
+body{
+    color: #e9e2e2;
+    background-color: #E52521;
+    text-align: center;
+}
+header{
+    background: linear-gradient(135deg, #E52521 0%, #FFFFFF 50%, #1D57A0 100%);
+    color: #E52521;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+header img {
+    border-radius: 10px;
+    margin: 15px 0;
+}
+section {
+    margin: 40px auto;
+    max-width: 900px;
+}
+section video{
+    border-radius: 10px;
+    margin: 15px 0;
+}
+ul, ol {
+    list-style-type: "🍄";
+    padding-left: 20px;
+    text-align: left;
+    margin: 20px auto;
+    max-width: 700px;
+    padding: 15px 25px;
+    border-radius: 10px;
+}
